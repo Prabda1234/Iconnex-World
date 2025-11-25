@@ -1,0 +1,347 @@
+:root {
+    font-family: "Inter", sans-serif;
+    --footer-color-top: #155DFC;
+    --footer-color-bottom: #0D3796;
+    --text-color-light: #ffffff;
+    --text-color-medium: rgba(255, 255, 255, 0.9);
+    --divider-color: rgba(255, 255, 255, 0.4);
+    --contact-icon-size: 1.1em;
+    --contact-icon-spacing: 15px;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.iconnex-footer {
+    background-image: linear-gradient(to bottom, var(--footer-color-top), var(--footer-color-bottom));
+    color: var(--text-color-light);
+    padding: 50px 0 20px 0;
+}
+
+
+.footer-content-top,
+.footer-bottom {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    padding: 10px 20px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+
+.footer-content-top {
+    gap: 120px;
+}
+
+
+.company-info {
+    max-width: 300px;
+}
+
+
+.logo-area {
+    margin-bottom: 20px;
+    align-items: flex-start;
+}
+
+
+.logo-line-1 {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 5px;
+}
+
+
+.company-text-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-top: 1px;
+    margin-bottom: 25px;
+    gap: 2px;
+}
+
+
+.footer-logo-link {
+    display: block;
+    margin-bottom: 0;
+}
+
+.footer-round-ic {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    display: block;
+}
+
+.company-name {
+    font-size: 1.1em;
+    font-weight: bold;
+    margin: 0;
+}
+
+.company-group {
+    font-size: 0.85em;
+    color: var(--text-color-medium);
+    margin: 0;
+}
+
+.description {
+    font-size: 10px;
+    font-weight: bold;
+    line-height: 1.6;
+    color: var(--text-color-medium);
+    margin: 20px 0 25px 0;
+}
+
+.follow-us {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.social-icon {
+    width: 38px;
+    height: 38px;
+    background-color: var(--text-color-light);
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--footer-color-top);
+    transition: opacity 0.3s;
+}
+
+.social-icon-img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+    display: block;
+}
+
+.social-icon:hover {
+    opacity: 0.8;
+}
+
+.nav-links {
+    display: flex;
+    flex-grow: 1;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.column-title {
+    font-weight: bold;
+    font-size: 1.25em;
+    margin-bottom: 25px;
+}
+
+.no-bullets {
+    list-style: none;
+    font-weight: bold;
+    padding: 0;
+    margin: 0;
+}
+
+.column li {
+    margin-bottom: 20px;
+}
+
+.column a {
+    color: var(--text-color-medium);
+    text-decoration: none;
+    font-size: 1.05em;
+    transition: color 0.3s;
+}
+
+.column a:hover {
+    color: var(--text-color-light);
+}
+
+
+.contact-details {
+    font-weight: bold;
+    max-width: 350px;
+}
+
+.contact-item {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: flex-start;
+    color: var(--text-color-medium);
+}
+
+.contact-icon-img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    margin-right: var(--contact-icon-spacing);
+    flex-shrink: 0;
+}
+
+.contact-item p {
+    margin: 0;
+    font-size: 1.05em;
+    line-height: 1.4;
+}
+
+
+.contact-item .contact-text-group {
+    margin-top: -3px;
+}
+
+.contact-item .contact-text-group p {
+    margin-bottom: 7px;
+}
+
+
+.divider {
+    border: 0;
+    height: 1px;
+    background: var(--divider-color);
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 80px;
+    font-size: 0.8em;
+    color: var(--text-color-medium);
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+
+.footer-bottom .bottom-links {
+    display: flex;
+    gap: 20px;
+    font-weight: bold;
+}
+
+.footer-bottom .bottom-links a {
+    text-decoration: none;
+    color: var(--text-color-light);
+}
+
+.footer-bottom .bottom-links a:hover {
+    text-decoration: underline;
+    color: var(--text-color-light);
+}
+
+@media (max-width: 767px) {
+    
+    /* 1. กล่องหลัก: Stack Vertically */
+    .footer-content-top {
+        flex-direction: column; 
+        gap: 40px; /* ระยะห่างระหว่าง Company Info, Links, Contact */
+        padding: 30px 20px;
+        flex-wrap: wrap; 
+    }
+
+    /* กำหนดให้ทุกกล่องหลักกินพื้นที่เต็มความกว้าง */
+    .company-info, 
+    .nav-links, 
+    .contact-details {
+        width: 100%;
+        max-width: none; 
+        margin-top: 0;
+        padding-left: 0;
+        padding-right: 0;
+    }
+    
+    /* 2. Company Info (ส่วนบนสุด) - จัดกึ่งกลาง */
+    .company-info {
+        align-items: flex-start !important; /* จัดองค์ประกอบภายในชิดซ้าย */
+        text-align: left !important;         /* จัดตัวหนังสือชิดซ้าย */
+        width: 100%;
+        padding: 0 20px; /* เว้นขอบซ้ายขวาให้สวยงาม */
+        box-sizing: border-box;
+        margin-bottom: 30px;
+        
+    }
+    .logo-area, .logo-line-1, .company-text-group, .social-icons {
+        text-align: center;
+        width: auto; /* ปล่อยให้ปรับขนาดตามเนื้อหา */
+    }
+    
+
+    /* 3. Navigation Links (Company & Services) - จัดเป็น Grid 2x2 */
+    .nav-links {
+        flex-direction: row; 
+        flex-wrap: wrap;     
+        justify-content: space-around; /* จัดกระจายให้ดูสวยงาม */
+        gap: 30px 0; /* ระยะห่างระหว่างแถวและคอลัมน์ */
+        padding: 0 10%; /* เว้นขอบให้ดูไม่ชิดเกินไป */
+    }
+    .column {
+        width: 45%; /* แบ่งเป็น 2 คอลัมน์ต่อแถว */
+        text-align: center;
+    }
+
+    /* 4. Contact Details - เรียงลงมา จัดกึ่งกลาง */
+    .contact-details {
+        padding: 0 5%;
+        text-align: center;
+    }
+    .contact-item {
+        justify-content: center; /* จัดไอคอนและข้อความให้อยู่กลาง */
+        margin-bottom: 10px;
+    }
+
+    /* 5. Footer Bottom - Stack Vertically */
+    .footer-bottom {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 20px 20px;
+        gap: 10px;
+    }
+    .footer-bottom .bottom-links {
+        flex-direction: column; /* ลิงก์ Privacy / Terms Stack ลงมา */
+        gap: 5px;
+    }
+}@media (max-width: 767px) {
+    
+    /* 1. Logo บริษัท (สมมติ class: .company-logo-img) */
+    .footer-round-icon {
+        width: 43px; /* ลดขนาดโลโก้ให้เล็กลง */
+        height: 42px;
+    }
+
+    /* 2. Social Icons (สมมติ class: .social-icon-img) */
+    .social-icon {
+        width: 28px; /* ปรับขนาดกรอบไอคอน */
+        height: 28px;
+        border-radius: 4px; /* ปรับมุมโค้งเล็กน้อย */
+    }
+    .social-icon-img {
+        width: 18px; /* ลดขนาดไอคอน Social ภายใน */
+        height: 18px;
+    }
+
+    /* 3. Contact Icons (สมมติ class: .contact-icon-img) */
+    .contact-icon-img {
+        width: 18px; /* ลดขนาดไอคอน Contact */
+        height: 18px;
+        margin-right: 8px; /* ปรับระยะห่าง */
+    }
+
+    /* 4. Background Decorations (สมมติ class: .footer-decoration-img) */
+    /* ถ้ามีรูปตกแต่งพื้นหลัง footer ที่อาจจะล้นจอ ให้ซ่อนไปเลย */
+    .footer-decoration-img {
+        display: none !important; 
+    }
+
+    /* ... โค้ด Footer Mobile ที่ให้ไปก่อนหน้านี้ ... */
+}
